@@ -1,0 +1,1247 @@
+/* 1. PENGATURAN DASAR */
+:root {
+    --teal-dark: #0B4F52;
+    --teal-light: #0D9488;
+    --light-gray: #F4F7F8;
+    --white: #FFFFFF;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--white);
+    color: var(--teal-dark);
+}
+a {
+    text-decoration: none;
+}
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* 2. NAVBAR */
+
+.header {
+    width: 100%;
+    height: 43px;
+    background-color: var(--teal-dark);
+}
+.navbar {
+    width: 100%;
+    height: 43px;
+    min-height: 43px;
+    padding: 0 3%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 600;
+}
+.logo img {
+    width: 48px;
+    height: 38px;
+    object-fit: contain;
+}
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    list-style: none;
+}
+.nav-menu a {
+    color: var(--white);
+    font-size: 9px;
+    font-weight: 400;
+}
+.nav-button {
+    background-color: var(--teal-light);
+    color: var(--white);
+    padding: 6px 18px;
+    border-radius: 5px;
+    font-size: 9px;
+}
+.nav-button:hover,
+.btn:hover {
+    opacity: 0.85;
+}
+
+
+/* 3. HERO BERANDA */
+.hero {
+    width: 100%;
+    min-height: calc(100vh - 43px);
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.18),
+            rgba(0, 0, 0, 0.35)
+        ),
+        url("images/hero-beranda.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: var(--white);
+    padding: 30px 20px;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 850px;
+}
+.hero-content h1 {
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+.hero-content h3 {
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 14px;
+}
+.hero-content p {
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+.btn {
+    display: inline-block;
+    background-color: var(--teal-light);
+    color: var(--white);
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 400;
+    transition: 0.3s;
+}
+
+/* 4. DESTINASI UNGGULAN */
+.featured {
+    width: 100%;
+    padding: 40px 5.5% 45px;
+    background-color: var(--white);
+}
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+.section-heading h2 {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--teal-dark);
+    margin-bottom: 5px;
+}
+.section-heading p {
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--teal-dark);
+}
+.featured-container {
+    max-width: 1000px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+.featured-card {
+    background-color: var(--light-gray);
+    border-radius: 10px;
+    overflow: hidden;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.16);
+
+    transition: 0.3s;
+}
+.featured-card:hover {
+    transform: translateY(-3px);
+}
+.featured-card > img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+.card-content {
+    padding: 15px 18px 18px;
+}
+.card-content h3 {
+    color: var(--teal-dark);
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+.card-content p {
+    color: #263C3D;
+    font-size: 11px;
+    line-height: 1.7;
+}
+.card-content .location {
+    margin-bottom: 5px;
+}
+.card-content a {
+    display: inline-block;
+    color: var(--teal-light);
+
+    font-size: 11px;
+    font-weight: 500;
+
+    margin-top: 8px;
+}
+.card-content a:hover {
+    text-decoration: underline;
+}
+
+
+/* 5. BANNER JELAJAH */
+
+.journey-banner {
+    width: 100%;
+    max-width: 1000px;
+    height: 180px;
+    min-height: 0;
+
+    margin: 5px auto 20px;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+
+    background-color: var(--teal-dark);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.journey-text {
+    padding: 18px 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    color: var(--white);
+}
+
+.journey-text h2 {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 5px;
+}
+
+.journey-text p {
+    font-size: 9px;
+    font-weight: 300;
+    margin-bottom: 9px;
+}
+
+.journey-text .btn {
+    font-size: 8px;
+    padding: 6px 13px;
+}
+
+.journey-image {
+    width: 100%;
+    height: 180px;
+    min-height: 0;
+}
+
+.journey-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* ==========================================
+   6. FOOTER
+========================================== */
+
+.footer {
+    width: 100%;
+    background-color: var(--teal-dark);
+    color: var(--white);
+}
+.footer-container {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+
+    padding: 30px 5.5%;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr;
+    gap: 60px;
+}
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: 600;
+}
+.footer-logo img {
+    width: 48px;
+    height: 40px;
+    object-fit: contain;
+}
+.footer-about p,
+.footer-follow p {
+    max-width: 280px;
+    margin-top: 12px;
+
+    font-size: 11px;
+    font-weight: 300;
+    line-height: 1.7;
+}
+.footer-navigation,
+.footer-follow {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.footer-navigation h4,
+.footer-follow h4 {
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+.footer-navigation a {
+    color: var(--white);
+    font-size: 11px;
+    font-weight: 300;
+    margin-bottom: 7px;
+}
+.footer-navigation a:hover {
+    color: var(--teal-light);
+}
+
+/* 7. IKON SOSIAL MEDIA */
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+}
+.social-links a {
+    width: 21px;
+    height: 21px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--white);
+    color: var(--teal-dark);
+
+    border-radius: 50%;
+}
+.social-links svg {
+    width: 13px;
+    height: 13px;
+}
+
+/* 8. FORM EMAIL FOOTER */
+.subscribe-form {
+    display: flex;
+    width: 100%;
+    max-width: 220px;
+    margin-top: 9px;
+}
+.subscribe-form input {
+    width: 100%;
+    min-width: 0;
+
+    padding: 8px 10px;
+
+    border: none;
+    outline: none;
+
+    border-radius: 5px 0 0 5px;
+
+    font-family: inherit;
+    font-size: 10px;
+}
+.subscribe-form button {
+    padding: 0 12px;
+
+    border: none;
+    border-radius: 0 5px 5px 0;
+
+    background-color: var(--light-gray);
+    color: var(--teal-dark);
+
+    cursor: pointer;
+}
+
+/* 9. COPYRIGHT */
+.copyright {
+    padding: 10px;
+
+    text-align: center;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+
+    font-size: 10px;
+    font-weight: 300;
+}
+
+/* 10. RESPONSIVE TABLET */
+
+@media screen and (max-width: 768px) {
+    .navbar {
+        padding: 0 4%;
+    }
+    .nav-menu {
+        gap: 20px;
+    }
+    .hero {
+        height: 650px;
+    }
+    .hero-content h1 {
+        font-size: 48px;
+    }
+    .featured {
+        padding: 35px 4%;
+    }
+    .featured-container {
+        gap: 15px;
+    }
+    .featured-card > img {
+        height: 180px;
+    }
+    .journey-banner {
+        width: 92%;
+    }
+    .footer-container {
+        gap: 25px;
+    }
+}
+
+/* 11. RESPONSIVE HP */
+@media screen and (max-width: 480px) {
+    .header {
+        height: auto;
+    }
+    .navbar {
+        height: auto;
+        min-height: 65px;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 12px 5%;
+    }
+    .logo {
+        font-size: 12px;
+    }
+    .logo img {
+        width: 30px;
+    }
+    .nav-menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 28px;
+    }
+    .nav-menu a {
+        font-size: 11px;
+    }
+    .nav-button {
+        padding: 8px 15px;
+        font-size: 10px;
+    }
+    .hero {
+        height: 520px;
+        padding: 20px;
+    }
+    .hero-content h1 {
+        font-size: 36px;
+    }
+    .hero-content h3 {
+        font-size: 15px;
+    }
+    .hero-content p {
+        font-size: 10px;
+    }
+    .featured {
+        padding: 30px 5%;
+    }
+    .section-heading h2 {
+        font-size: 19px;
+    }
+    .section-heading p {
+        font-size: 11px;
+    }
+    .featured-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+    .featured-card > img {
+        height: 200px;
+    }
+    .card-content h3 {
+        font-size: 13px;
+    }
+    .card-content p,
+    .card-content a {
+        font-size: 10px;
+    }
+    .journey-banner {
+        width: 90%;
+        grid-template-columns: 1fr;
+    }
+    .journey-text {
+        padding: 22px;
+    }
+    .journey-text h2 {
+        font-size: 18px;
+    }
+    .journey-text p {
+        font-size: 11px;
+    }
+    .journey-image {
+        height: 150px;
+        min-height: 150px;
+    }
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 25px 7%;
+    }
+}
+
+/* 12. HALAMAN DESTINASI */
+
+.destination-section {
+    width: 100%;
+    padding: 28px 5%;
+    background-color: var(--white);
+}
+
+.destination-container {
+    max-width: 1344px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 48px 36px;
+}
+
+/* KARTU DESTINASI */
+.destination-card {
+    display: flex;
+    width: 100%;
+    height: 310px;
+    box-sizing: border-box;
+
+    background-color: #F4F6F8;
+    border-radius: 14px;
+    overflow: hidden;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.18);
+}
+
+/* GAMBAR KIRI */
+.destination-card > img {
+    width: 47%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* KONTEN KANAN */
+.destination-card-content {
+    width: 53%;
+    box-sizing: border-box;
+    padding: 20px 18px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.destination-card-content h3 {
+    color: #111;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0 0 16px;
+}
+
+.destination-card-content p {
+    color: #222;
+    font-size: 12px;
+    line-height: 1.5;
+    margin: 0 0 16px;
+}
+
+.destination-card-content ul {
+    width: 100%;
+    list-style: none;
+    margin: 0 0 16px;
+    padding: 0;
+}
+
+.destination-card-content li {
+    position: relative;
+    color: #222;
+    font-size: 12px;
+    line-height: 1.4;
+    padding-left: 19px;
+    margin-bottom: 12px;
+}
+
+.destination-card-content li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 1px;
+
+    width: 13px;
+    height: 13px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #A5A5A5;
+    color: white;
+    border-radius: 3px;
+
+    font-size: 10px;
+    font-weight: 700;
+}
+
+/* TOMBOL */
+.destination-button {
+    display: inline-block;
+    background-color: #0D9488;
+    color: white;
+
+    padding: 9px 27px;
+    border-radius: 6px;
+
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.destination-button:hover {
+    opacity: 0.85;
+}
+
+/* RESPONSIVE TABLET */
+@media screen and (max-width: 768px) {
+
+    .destination-container {
+        gap: 25px;
+    }
+
+    .destination-card {
+        height: 350px;
+    }
+
+    .destination-card > img {
+        width: 42%;
+    }
+
+    .destination-card-content {
+        width: 58%;
+        padding: 18px 14px;
+    }
+
+    .destination-card-content h3 {
+        font-size: 16px;
+        margin-bottom: 15px;
+    }
+
+    .destination-card-content p {
+        font-size: 12px;
+        margin-bottom: 15px;
+    }
+
+    .destination-card-content li {
+        font-size: 11px;
+        padding-left: 19px;
+        margin-bottom: 14px;
+    }
+
+    .destination-button {
+        font-size: 11px;
+        padding: 8px 20px;
+    }
+}
+
+/* RESPONSIVE HP */
+@media screen and (max-width: 480px) {
+
+    .destination-section {
+        padding: 25px 5%;
+    }
+
+    .destination-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .destination-card {
+        height: 270px;
+    }
+
+    .destination-card > img {
+        width: 43%;
+    }
+
+    .destination-card-content {
+        width: 57%;
+        padding: 15px 12px;
+    }
+
+    .destination-card-content h3 {
+        font-size: 15px;
+        margin-bottom: 12px;
+    }
+
+    .destination-card-content p {
+        font-size: 10px;
+        margin-bottom: 12px;
+    }
+
+    .destination-card-content li {
+        font-size: 10px;
+        padding-left: 18px;
+        margin-bottom: 10px;
+    }
+
+    .destination-card-content li::before {
+        width: 13px;
+        height: 13px;
+        font-size: 9px;
+    }
+
+    .destination-button {
+        font-size: 10px;
+        padding: 7px 18px;
+    }
+}
+
+/* 12. HERO HALAMAN DESTINASI */
+.destination-hero {
+    width: 100%;
+    height: 420px;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.20),
+            rgba(0, 0, 0, 0.30)
+        ),
+        url("images/hero-destinasi.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: var(--white);
+    padding: 30px 20px;
+}
+
+.destination-hero-content {
+    width: 100%;
+    max-width: 850px;
+}
+
+.destination-hero-content h1 {
+    font-size: 42px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.destination-hero-content p {
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.6;
+}
+
+/* POSISI GAMBAR KARTU DESTINASI *
+/* Pegunungan */
+.destination-card:nth-child(1) > img {
+    object-position: center center;
+}
+
+/* Pantai & Laut */
+.destination-card:nth-child(2) > img {
+    object-position: center center;
+}
+
+/* Pulau Tropis */
+.destination-card:nth-child(3) > img {
+    object-position: center center;
+}
+
+/* Danau */
+.destination-card:nth-child(4) > img {
+    object-position: center center;
+}
+
+/* Air Terjun */
+.destination-card:nth-child(5) > img {
+    object-position: center center;
+}
+
+/* Hutan & Taman Nasional */
+.destination-card:nth-child(6) > img {
+    object-position: center center;
+}
+
+
+/* 13. HALAMAN JELAJAHI */
+
+/* HERO JELAJAHI */
+.explore-hero {
+    width: 100%;
+    height: 420px;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.15),
+            rgba(0, 0, 0, 0.25)
+        ),
+        url("images/hero-jelajahi.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: var(--white);
+    padding: 30px 20px;
+}
+
+.explore-hero-content {
+    width: 100%;
+    max-width: 850px;
+}
+
+.explore-hero-content h1 {
+    font-size: 42px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.explore-hero-content p {
+    font-size: 16px;
+    font-weight: 300;
+}
+
+
+/* GALERI KEINDAHAN ALAM */
+.explore-gallery {
+    width: 100%;
+    padding: 28px 5.5% 60px;
+    background-color: var(--white);
+}
+
+.explore-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.explore-heading h2 {
+    color: var(--teal-dark);
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.explore-heading p {
+    color: var(--teal-dark);
+    font-size: 14px;
+}
+
+.gallery-container {
+    max-width: 1344px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.gallery-container img {
+    width: 100%;
+    height: 195px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* TIPS PERJALANAN & FORM KONTAK */
+
+.explore-information {
+    width: 100%;
+    max-width: 1344px;
+    margin: 0 auto;
+    padding: 0 0 55px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+
+.tips-card,
+.contact-card {
+    background: var(--light-gray);
+    border: 1px solid #DCE5E6;
+    border-radius: 12px;
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.12);
+    padding: 34px 40px;
+    min-height: 458px;
+}
+
+.tips-card h3,
+.contact-card h3 {
+    color: var(--teal-dark);
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.tip-item {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    margin-bottom: 25px;
+}
+
+.tip-icon {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--teal-dark);
+}
+
+.tip-icon svg {
+    width: 32px;
+    height: 32px;
+    fill: currentColor;
+}
+
+.tip-item p {
+    color: var(--teal-dark);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.contact-card > p {
+    color: var(--teal-dark);
+    font-size: 11px;
+    line-height: 1.5;
+    max-width: 390px;
+    margin-bottom: 15px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-card input,
+.contact-card textarea {
+    width: 100%;
+    padding: 10px 12px;
+    background: var(--light-gray);
+    border: 1px solid #D1D9DA;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 11px;
+    color: var(--teal-dark);
+}
+
+.contact-form textarea {
+    height: 70px;
+    resize: none;
+}
+
+.contact-form button {
+    width: 120px;
+    margin-top: 8px;
+    padding: 9px 15px;
+    border: none;
+    border-radius: 6px;
+    background: var(--teal-light);
+    color: white;
+    font-family: inherit;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    opacity: 0.85;
+}
+
+@media (max-width: 768px) {
+    .explore-information {
+        padding: 0 5% 40px;
+        grid-template-columns: 1fr;
+    }
+
+    .tips-card,
+    .contact-card {
+        min-height: auto;
+        padding: 28px 25px;
+    }
+}
+
+/* LIGHTBOX GALERI */
+
+.gallery-image-button {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.gallery-image-button img {
+    display: block;
+    transition: transform 0.35s ease;
+}
+
+.gallery-image-button:hover img {
+    transform: scale(1.05);
+}
+
+.gallery-image-button:focus-visible {
+    outline: 3px solid var(--teal-light);
+    outline-offset: 3px;
+}
+
+/* Latar belakang pembesar foto */
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.88);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.lightbox.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.lightbox-image {
+    display: block;
+    max-width: 90%;
+    max-height: 85vh;
+    object-fit: contain;
+    border-radius: 10px;
+    transform: scale(0.92);
+    transition: transform 0.3s ease;
+}
+
+.lightbox.active .lightbox-image {
+    transform: scale(1);
+}
+
+/* Tombol tutup */
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    border: none;
+    background: transparent;
+    color: white;
+    font-size: 42px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.lightbox-close:hover {
+    color: var(--teal-light);
+}
+
+/* Tampilan HP */
+@media (max-width: 480px) {
+    .lightbox {
+        padding: 15px;
+    }
+
+    .lightbox-image {
+        max-width: 100%;
+        max-height: 75vh;
+    }
+
+    .lightbox-close {
+        top: 15px;
+        right: 20px;
+        font-size: 36px;
+    }
+}
+
+/* PERBAIKAN UKURAN KARTU JELAJAHI */
+
+.explore-information {
+    width: 89%;
+    max-width: 1344px;
+    margin: 0 auto;
+    padding: 0 0 55px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+
+.tips-card,
+.contact-card {
+    width: 100%;
+    height: 458px;
+    min-height: 458px;
+    padding: 34px 40px;
+    box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+    .explore-information {
+        width: 90%;
+        grid-template-columns: 1fr;
+    }
+
+    .tips-card,
+    .contact-card {
+        height: auto;
+        min-height: auto;
+    }
+}
+
+/* HALAMAN ERROR 404 */
+
+.error-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    background-color: var(--light-gray);
+    text-align: center;
+}
+
+.error-content {
+    width: 100%;
+    max-width: 600px;
+}
+
+.error-content img {
+    width: 85px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.error-content h1 {
+    color: var(--teal-dark);
+    font-size: 110px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.error-content h2 {
+    color: var(--teal-dark);
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.error-content p {
+    color: var(--teal-dark);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.error-button {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: var(--teal-light);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.error-button:hover {
+    background-color: var(--teal-dark);
+}
+
+@media (max-width: 480px) {
+    .error-content h1 {
+        font-size: 80px;
+    }
+
+    .error-content h2 {
+        font-size: 19px;
+    }
+
+    .error-content p {
+        font-size: 12px;
+    }
+}
+
+
+/* VALIDASI FORM KONTAK */
+
+.contact-card .form-message {
+    margin-top: 10px;
+    font-size: 12px;
+    line-height: 1.6;
+    color: var(--teal-dark);
+}
+
+.contact-card .form-message.success {
+    color: var(--teal-dark);
+    font-weight: 500;
+}
+
+.contact-card .form-message.error {
+    color: #B42318;
+    font-weight: 500;
+}

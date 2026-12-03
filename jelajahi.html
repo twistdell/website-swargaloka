@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Swargaloka | Jelajahi</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <img src="images/logo-swargaloka.png" alt="Logo Swargaloka" />
+          <span>Swargaloka</span>
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="destinasi.html">Destinasi</a></li>
+          <li><a href="jelajahi.html" class="active">Jelajahi</a></li>
+        </ul>
+
+        <a href="#kontak" class="nav-button">Kontak</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="explore-hero">
+        <div class="explore-hero-content">
+          <h1>Jelajahi Lebih Jauh</h1>
+
+          <p>Temukan keindahan alam Indonesia dari berbagai sudut</p>
+        </div>
+      </section>
+
+      <section class="explore-gallery">
+        <div class="explore-heading">
+          <h2>Galeri Keindahan Alam</h2>
+          <p>Beberapa potret keindahan alam Indonesia</p>
+        </div>
+
+        <div class="gallery-container">
+          <button
+            type="button"
+            class="gallery-image-button"
+            aria-label="Perbesar foto Raja Ampat">
+            <img
+              src="images/galeri-1.jpg"
+              alt="Pemandangan pulau tropis Raja Ampat"
+            />
+          </button>
+
+          <button
+            type="button"
+            class="gallery-image-button"
+            aria-label="Perbesar foto gunung saat matahari terbit">
+            <img
+              src="images/galeri-2.jpg"
+              alt="Pemandangan gunung saat matahari terbit"
+            />
+          </button>
+
+          <button
+            type="button"
+            class="gallery-image-button"
+            aria-label="Perbesar foto pantai dan batu karang">
+            <img
+              src="images/galeri-3.jpg"
+              alt="Pemandangan pantai dan batu karang"
+            />
+          </button>
+
+          <button
+            type="button"
+            class="gallery-image-button"
+            aria-label="Perbesar foto Gunung Bromo">
+            <img src="images/galeri-4.jpg" alt="Pemandangan Gunung Bromo" />
+          </button>
+
+          <button
+            type="button"
+            class="gallery-image-button"
+            aria-label="Perbesar foto pegunungan Indonesia">
+            <img
+              src="images/galeri-5.jpg"
+              alt="Pemandangan pegunungan Indonesia"
+            />
+          </button>
+
+          <button
+            type="button"
+            class="gallery-image-button"
+            aria-label="Perbesar foto danau dan pegunungan">
+            <img
+              src="images/galeri-6.jpg"
+              alt="Pemandangan danau dan pegunungan"
+            />
+          </button>
+        </div>
+      </section>
+      <div class="lightbox" id="galleryLightbox" aria-hidden="true">
+        <button type="button" class="lightbox-close" aria-label="Tutup">
+          &times;
+        </button>
+
+        <img class="lightbox-image" id="lightboxImage" src="" alt="" />
+      </div>
+
+      <section class="explore-information">
+        <div class="tips-card">
+          <h3>Tips Perjalanan</h3>
+
+          <div class="tip-item">
+            <span class="tip-icon">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M10 3h4v3h5a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5V3zm2 2v3h-1V5h1zm-1 5v3H8v2h3v3h2v-3h3v-2h-3v-3h-2z"
+                />
+              </svg>
+            </span>
+
+            <p>Siapkan fisik dan perlengkapan yang memadai</p>
+          </div>
+
+          <div class="tip-item">
+            <span class="tip-icon">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M7 2 2 10h3l-3 5h5v7h2v-7h5l-3-5h3L9 2H7zm11 3-4 7h2l-3 4h4v6h2v-6h4l-3-4h2l-3-7h-1z"
+                />
+              </svg>
+            </span>
+
+            <p>Jaga kebersihan dan kelestarian alam</p>
+          </div>
+
+          <div class="tip-item">
+            <span class="tip-icon">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 21s-8-4.8-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.2-8 11-8 11zM2 16h5l2 2 3-3h4l3 2h3v2h-4l-3-2h-2l-4 4-3-3H2v-2z"
+                />
+              </svg>
+            </span>
+
+            <p>Hormati budaya dan adat setempat</p>
+          </div>
+
+          <div class="tip-item">
+            <span class="tip-icon">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M12 2 21 5v6c0 5.5-3.8 9.5-9 11-5.2-1.5-9-5.5-9-11V5l9-3zm-1 5v7h2V7h-2zm0 9v2h2v-2h-2z"
+                />
+              </svg>
+            </span>
+
+            <p>Pastikan keamanan selama perjalanan</p>
+          </div>
+
+          <div class="tip-item">
+            <span class="tip-icon">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M9 3 7.5 5H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3.5L15 3H9zm3 5a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"
+                />
+              </svg>
+            </span>
+
+            <p>Dokumentasikan momen terbaikmu</p>
+          </div>
+        </div>
+
+        <!-- FORM KONTAK -->
+        <div class="contact-card" id="kontak">
+          <h3>Form Kontak</h3>
+
+          <p>
+            Punya pertanyaan atau ingin bekerjasama? Hubungi kami melalui
+            formulir di bawah ini.
+          </p>
+
+          <form class="contact-form">
+            <input
+              type="text"
+              name="nama"
+              placeholder="Nama Lengkap"
+              aria-label="Nama Lengkap"
+              required
+            />
+
+            <input
+              type="email"
+              name="email"
+              placeholder="Email"
+              aria-label="Email"
+              required
+            />
+
+            <textarea
+              name="pesan"
+              placeholder="Pesan"
+              aria-label="Pesan"
+              required
+            ></textarea>
+
+            <button type="submit">Kirim Pesan</button>
+            <p class="form-message" id="contactMessage" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- INFORMASI WEBSITE -->
+        <div class="footer-about">
+          <div class="footer-logo">
+            <img src="images/logo-swargaloka.png" alt="Logo Swargaloka" />
+            <span>Swargaloka</span>
+          </div>
+
+          <p>
+            Situs wisata alam Indonesia untuk menginspirasi perjalananmu
+            menjelajahi negeri tercinta.
+          </p>
+
+          <div class="social-links">
+            <a href="#" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  fill="currentColor"
+                  d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.6V3.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.2H7.5V13h2.7v8z"
+                />
+              </svg>
+            </a>
+
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect
+                  x="3"
+                  y="3"
+                  width="18"
+                  height="18"
+                  rx="5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="4"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                />
+                <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" />
+              </svg>
+            </a>
+
+            <a href="#" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect
+                  x="2"
+                  y="5"
+                  width="20"
+                  height="14"
+                  rx="4"
+                  fill="currentColor"
+                />
+                <path d="M10 9v6l5-3z" fill="#0B4F52" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-navigation">
+          <h4>Navigasi</h4>
+
+          <a href="index.html">Beranda</a>
+          <a href="destinasi.html">Destinasi</a>
+          <a href="jelajahi.html">Jelajahi</a>
+          <a href="#kontak">Kontak</a>
+        </div>
+
+        <div class="footer-follow">
+          <h4>Ikuti Kami</h4>
+
+          <p>
+            Dapatkan informasi terbaru tentang destinasi wisata alam Indonesia.
+          </p>
+
+          <form class="subscribe-form">
+            <input
+              type="email"
+              placeholder="Email kamu"
+              aria-label="Email kamu"
+              required
+            />
+
+            <button type="submit" aria-label="Kirim email">➤</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="copyright">
+        © 2026 Swargaloka. All rights reserved.
+      </div>
+    </footer>
+
+    <script>
+      const lightbox = document.getElementById("galleryLightbox");
+      const lightboxImage = document.getElementById("lightboxImage");
+      const galleryImages = document.querySelectorAll(
+        ".gallery-image-button img",
+      );
+      const closeButton = document.querySelector(".lightbox-close");
+
+      galleryImages.forEach(function (image) {
+        image.addEventListener("click", function () {
+          lightboxImage.src = image.src;
+          lightboxImage.alt = image.alt;
+
+          lightbox.classList.add("active");
+          lightbox.setAttribute("aria-hidden", "false");
+
+          document.body.style.overflow = "hidden";
+
+          closeButton.focus();
+        });
+      });
+
+      function closeLightbox() {
+        lightbox.classList.remove("active");
+        lightbox.setAttribute("aria-hidden", "true");
+        lightboxImage.src = "";
+
+        document.body.style.overflow = "";
+      }
+
+      closeButton.addEventListener("click", closeLightbox);
+
+      lightbox.addEventListener("click", function (event) {
+        if (event.target === lightbox) {
+          closeLightbox();
+        }
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && lightbox.classList.contains("active")) {
+          closeLightbox();
+        }
+      });
+    </script>
+
+    <script>
+        const contactForm = document.querySelector(".contact-form");
+        const contactMessage = document.getElementById("contactMessage");
+
+        contactForm.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const nama = contactForm.elements["nama"].value.trim();
+            const email = contactForm.elements["email"].value.trim();
+            const pesan = contactForm.elements["pesan"].value.trim();
+            contactMessage.className = "form-message";
+            if (nama.length < 3) {
+                contactMessage.textContent = "Nama harus terdiri dari minimal 3 karakter.";
+                contactMessage.classList.add("error");
+                return;
+            }
+            if (pesan.length < 10) {
+                contactMessage.textContent = "Pesan harus terdiri dari minimal 10 karakter.";
+                contactMessage.classList.add("error");
+                return;
+            }
+
+            contactMessage.textContent = "Form berhasil divalidasi! Terima kasih telah menghubungi Swargaloka.";
+            contactMessage.classList.add("success");
+            contactForm.reset();
+        });
+        </script>
+    </body>
+    </html>
+  </body>
+</html>
